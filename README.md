@@ -12,6 +12,11 @@ Verified package lists, automatic dependency resolution and full repository mirr
 ![macOS](https://img.shields.io/badge/macOS-238636)
 
 </div>
+<table align="center">  
+  <tr>
+    <td><img src="assets/showcase/main.png" alt="GUI" width="800" height="500" ></td>
+  </tr>
+</table>
 
 ## Features
 
